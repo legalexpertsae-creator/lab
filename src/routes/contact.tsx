@@ -17,7 +17,7 @@ export const Route = createFileRoute("/contact")({
   component: ContactPage,
 });
 
-const CONTACT_EMAIL = "consumer-ae@gmail.com";
+const CONTACT_EMAIL = "emirate-right@gmail.com";
 
 function ContactPage() {
   return (

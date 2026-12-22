@@ -90,12 +90,12 @@ export function Footer() {
               </li>
               <li className="pt-3">
                 <a
-                  href="mailto:consumer-ae@gmail.com"
+                  href="mailto:emirate-right@gmail.com"
                   className="inline-flex items-center gap-2 rounded-full border border-border bg-card px-4 py-2.5 text-xs text-secondary-foreground shadow-soft transition-colors hover:border-primary hover:bg-primary hover:text-primary-foreground"
                   dir="ltr"
                 >
                   <Mail className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
-                  <span className="font-mono font-medium">consumer-ae@gmail.com</span>
+                  <span className="font-mono font-medium">emirate-right@gmail.com</span>
                 </a>
               </li>
             </ul>
